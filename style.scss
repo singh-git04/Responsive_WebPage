@@ -2,6 +2,7 @@
     font-family:font;
     src: url(./fonts/Chillax-Regular.otf);
 }
+ 
 
 *{   padding: 0;
     margin: 0;
@@ -27,7 +28,7 @@ html{
 }
 
 section{
-    max-width: 2000px;
+    max-width: 3000px;
 }
 body{
     background-color: rgb(19, 19, 19);
@@ -63,6 +64,7 @@ main{
                  @include flexcloumn(0.7rem);
 
                 h1{ 
+                    color: white;
                     font-weight: 200;
                     font-size: 2.5rem;
                     text-transform: uppercase;
@@ -113,6 +115,7 @@ main{
             h2{
                 font-size: 3rem;
                 font-weight: 500;
+                color: white;
             }
         }
          
@@ -147,10 +150,12 @@ main{
                  @include flexcloumn(0.7rem);
 
                 h1{ 
-                    font-weight: 200;
+                    font-weight: lighter;
                     font-size: 2.5rem;
                     text-transform: uppercase;
                     line-height: 2.9rem;
+                    font-family: font;
+                    color: white;
                 }
 
                 p{
@@ -166,6 +171,226 @@ main{
 
         }
     }
+
+    section.view4{
+        @include flexcloumn(0.9rem);
+        width: 100%;
+        padding: 1rem;
+
+
+        .top{
+            width: 100%;
+
+            img{
+                width: 100%;
+                border-radius: 1rem;
+
+            }
+        }
+
+        .bottom{
+            width: 100%;
+            
+            border-radius: 0.7rem;
+            padding: 2rem;
+            @include flexcloumn(3rem);
+
+            .text{
+                @include flexcloumn(1rem);
+                
+
+                h1{
+                    font-family: font;
+                    font-weight: 100;
+                    color: white;
+                }
+
+                p{
+                    font-size: 1.2rem;
+                    line-height: 2rem;
+                    opacity: 0.7;
+                }
+            }
+            
+             
+        }
+
+         .bottom>p{
+            font-weight: 500;
+        }
+    }
+
+    section.heading{
+        width: 100%;
+        .headline{
+        padding: 2rem;
+        font-size: 2.4rem;
+        }
+    }
+
+   section.view5{
+    width: 100%;
+    @include flexcloumn(1rem);
+    padding: 1rem;
+    
+    .card1{
+        width: 100%;
+        background-image: url(./img/card1img.png);
+        background-size: cover;
+        aspect-ratio: 1/1;
+        border-radius: 1rem;
+
+        @include flexcloumn(0rem);
+        justify-content: space-between;
+        padding: 1rem;
+        
+        .icon , .bottom{
+            background-color: rgba(121, 119, 119, 0.39);
+            backdrop-filter: blur(5px);
+            border-radius: 0.4rem;
+            border: 1px solid rgba(216, 216, 216, 0.438);
+        }
+
+        .top{
+            @include flexcloumn(0.5rem);
+            flex-direction: row;
+            justify-content: flex-end;
+
+            .icon{
+                 font-size: 1.2rem;
+                width: fit-content;
+                border-radius: 50%;
+                padding: 0.6rem 0.7rem;
+                 
+            }
+        }
+
+        .bottom{
+            @include flexcloumn(0rem);
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 1rem ;
+
+            p{
+                color: white;
+                font-size: 1.2rem;
+                text-transform: uppercase;
+            }
+        }
+
+       
+
+
+       
+
+    }
+
+    .card2{
+        width: 100%;
+        background-image: url(./img/card2img.webp);
+        background-size: cover;
+        aspect-ratio: 1/1;
+         border-radius: 1rem;
+
+        @include flexcloumn(0rem);
+        justify-content: space-between;
+        padding: 1rem;
+        
+        .icon , .bottom{
+            background-color: rgba(121, 119, 119, 0.39);
+            backdrop-filter: blur(5px);
+            border-radius: 0.4rem;
+            border: 1px solid rgba(216, 216, 216, 0.438);
+        }
+
+        .top{
+            @include flexcloumn(0.5rem);
+            flex-direction: row;
+            justify-content: flex-end;
+
+            .icon{
+                font-size: 1.2rem;
+                width: fit-content;
+                border-radius: 50%;
+                padding: 0.6rem 0.7rem;
+                 
+            }
+        }
+
+        .bottom{
+            @include flexcloumn(0rem);
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 1rem ;
+
+            p{
+                color: white;
+                font-size: 1.2rem;
+                text-transform: uppercase;
+            }
+        }
+
+       
+
+
+       
+
+    }
+
+    .card3{
+        width: 100%;
+        background-image: url(./img/card3img.webp);
+        background-size: cover;
+        aspect-ratio: 1/1;
+         border-radius: 1rem;
+
+        @include flexcloumn(0rem);
+        justify-content: space-between;
+        padding: 1rem;
+        
+        .icon , .bottom{
+            background-color: rgba(121, 119, 119, 0.39);
+            backdrop-filter: blur(5px);
+            border-radius: 0.4rem;
+            border: 1px solid rgba(216, 216, 216, 0.438);
+        }
+
+        .top{
+            @include flexcloumn(0.5rem);
+            flex-direction: row;
+            justify-content: flex-end;
+
+            .icon{
+                font-size: 1.2rem;
+                width: fit-content;
+                border-radius: 50%;
+                padding: 0.6rem 0.7rem;
+                 
+            }
+        }
+
+        .bottom{
+            @include flexcloumn(0rem);
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 1rem ;
+
+            p{
+                color: white;
+                font-size: 1.2rem;
+                text-transform: uppercase;
+            }
+        }
+
+       
+
+
+       
+
+    }
+   }
+
+
 }
 
 @media(min-width:900px){
@@ -192,6 +417,7 @@ main{
                     font-size: 3.8rem;
                     font-weight: 100;
                     line-height: 4rem;
+                     
                 }
 
                 p{
@@ -223,6 +449,10 @@ main{
                 justify-content: space-between;
                 padding: 3rem;
 
+                h1{
+                    width: 85%;
+                }
+
                 .paragraph{
                     display: flex;
                     gap: 2rem;
@@ -237,5 +467,33 @@ main{
 
             
         }
+
+        section.view4{
+            flex-direction: row;
+            padding: 1rem 
+            4rem;
+
+            .top,.bottom{
+                width: 50%;
+            }
+
+            .bottom{
+                justify-content: space-between;
+            }
+
+            h1{
+                font-size: 3rem;
+            }
+
+            .paragraph{
+                display: flex;
+                 gap: 1rem;
+            }
+        }
+        
+        section.view5{
+            flex-direction: row;
+            padding: 4rem;   
+        }  
     }
 }

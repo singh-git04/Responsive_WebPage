@@ -20,7 +20,7 @@ html {
 }
 
 section {
-  max-width: 2000px;
+  max-width: 3000px;
 }
 
 body {
@@ -62,6 +62,7 @@ main section.view1 .bottom .text {
   gap: 0.7rem;
 }
 main section.view1 .bottom .text h1 {
+  color: white;
   font-weight: 200;
   font-size: 2.5rem;
   text-transform: uppercase;
@@ -105,6 +106,7 @@ main section.view2 .top .element small, main section.view2 .bottom .element smal
 main section.view2 .top .element h2, main section.view2 .bottom .element h2 {
   font-size: 3rem;
   font-weight: 500;
+  color: white;
 }
 main section.view3 {
   display: flex;
@@ -135,16 +137,210 @@ main section.view3 .bottom .text {
   gap: 0.7rem;
 }
 main section.view3 .bottom .text h1 {
-  font-weight: 200;
+  font-weight: lighter;
   font-size: 2.5rem;
   text-transform: uppercase;
   line-height: 2.9rem;
+  font-family: font;
+  color: white;
 }
 main section.view3 .bottom .text p {
   opacity: 0.7;
   font-size: 1.4rem;
   font-weight: 1.5rem;
   line-height: 1.9rem;
+}
+main section.view4 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view4 .top {
+  width: 100%;
+}
+main section.view4 .top img {
+  width: 100%;
+  border-radius: 1rem;
+}
+main section.view4 .bottom {
+  width: 100%;
+  border-radius: 0.7rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+main section.view4 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.view4 .bottom .text h1 {
+  font-family: font;
+  font-weight: 100;
+  color: white;
+}
+main section.view4 .bottom .text p {
+  font-size: 1.2rem;
+  line-height: 2rem;
+  opacity: 0.7;
+}
+main section.view4 .bottom > p {
+  font-weight: 500;
+}
+main section.heading {
+  width: 100%;
+}
+main section.heading .headline {
+  padding: 2rem;
+  font-size: 2.4rem;
+}
+main section.view5 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+main section.view5 .card1 {
+  width: 100%;
+  background-image: url(./img/card1img.png);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card1 .icon, main section.view5 .card1 .bottom {
+  background-color: rgba(121, 119, 119, 0.39);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border-radius: 0.4rem;
+  border: 1px solid rgba(216, 216, 216, 0.438);
+}
+main section.view5 .card1 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+main section.view5 .card1 .top .icon {
+  font-size: 1.2rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  padding: 0.6rem 0.7rem;
+}
+main section.view5 .card1 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card1 .bottom p {
+  color: white;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+main section.view5 .card2 {
+  width: 100%;
+  background-image: url(./img/card2img.webp);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card2 .icon, main section.view5 .card2 .bottom {
+  background-color: rgba(121, 119, 119, 0.39);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border-radius: 0.4rem;
+  border: 1px solid rgba(216, 216, 216, 0.438);
+}
+main section.view5 .card2 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+main section.view5 .card2 .top .icon {
+  font-size: 1.2rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  padding: 0.6rem 0.7rem;
+}
+main section.view5 .card2 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card2 .bottom p {
+  color: white;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+main section.view5 .card3 {
+  width: 100%;
+  background-image: url(./img/card3img.webp);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card3 .icon, main section.view5 .card3 .bottom {
+  background-color: rgba(121, 119, 119, 0.39);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border-radius: 0.4rem;
+  border: 1px solid rgba(216, 216, 216, 0.438);
+}
+main section.view5 .card3 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+main section.view5 .card3 .top .icon {
+  font-size: 1.2rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  padding: 0.6rem 0.7rem;
+}
+main section.view5 .card3 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view5 .card3 .bottom p {
+  color: white;
+  font-size: 1.2rem;
+  text-transform: uppercase;
 }
 
 @media (min-width: 900px) {
@@ -187,11 +383,35 @@ main section.view3 .bottom .text p {
     justify-content: space-between;
     padding: 3rem;
   }
+  main section.view3 .bottom h1 {
+    width: 85%;
+  }
   main section.view3 .bottom .paragraph {
     display: flex;
     gap: 2rem;
   }
   main section.view3 .bottom .paragraph p {
     font-size: 1rem;
+  }
+  main section.view4 {
+    flex-direction: row;
+    padding: 1rem 4rem;
+  }
+  main section.view4 .top, main section.view4 .bottom {
+    width: 50%;
+  }
+  main section.view4 .bottom {
+    justify-content: space-between;
+  }
+  main section.view4 h1 {
+    font-size: 3rem;
+  }
+  main section.view4 .paragraph {
+    display: flex;
+    gap: 1rem;
+  }
+  main section.view5 {
+    flex-direction: row;
+    padding: 4rem;
   }
 }/*# sourceMappingURL=style.css.map */
